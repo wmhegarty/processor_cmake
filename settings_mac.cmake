@@ -30,8 +30,8 @@ message(STATUS "MacOSX SDK version ${MAC_OSX_SDK_VER}")
 
 if(${MAC_OSX_SDK_VER} VERSION_LESS "13.0")
     message(FATAL_ERROR "MacOSX SDK < 13.0 not supported")
-elseif(${MAC_OSX_SDK_VER} VERSION_GREATER "26.0")
-    message(FATAL_ERROR "MacOSX SDK > 26.0 not supported")
+elseif(${MAC_OSX_SDK_VER} VERSION_GREATER "26.99")
+    message(FATAL_ERROR "MacOSX SDK > 26.x not supported")
 endif()
 
 # select minimum deployment target
